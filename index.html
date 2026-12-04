@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrianina – Portfolio</title>
+  <meta name="description" content="Portfolio de Andrianina, étudiant à l’EMIT Fianarantsoa (DA2I).">
+  <meta name="theme-color" content="#04100A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+  <canvas id="matrix" aria-hidden="true"></canvas>
+
+  <header class="site-header clay">
+    <a class="logo" href="#top">Razafimanantsoa Andrianina</a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#top">Accueil</a>
+      <a href="#cv">CV</a>
+      <a href="#competences">Compétences</a>
+      <a class="btn btn--accent clay-sm" href="#contact">Me contacter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <p class="eyebrow">Étudiant à l’EMIT Fianarantsoa · DA2I</p>
+        <h1>Je conçois des applications web <span class="accent">utiles</span> et soignées.</h1>
+        <div class="actions">
+          <a class="btn btn--accent clay-sm" href="#cv">Voir mon CV</a>
+          <a class="btn btn--soft clay-sm" href="#contact">Me contacter</a>
+        </div>
+      </div>
+
+      <div class="photo clay" role="img" aria-label="Photo de Andrianina">
+        <img src="Photo.jpg" alt="">
+      </div>
+    </section>
+
+    <section id="cv" class="container section">
+      <div class="panel clay cv">
+        <div>
+          <h2>Mon CV</h2>
+          <a class="btn btn--accent clay-sm" href="cv.pdf" download>Télécharger le PDF</a>
+        </div>
+        <img src="cv.jpg" alt="Mon CV">
+      </div>
+    </section>
+
+    <section id="competences" class="container section">
+      <h2 class="h2--spaced">Compétences</h2>
+      <div class="skills">
+        <div class="card clay">
+          <h3>Front-end</h3>
+          <ul class="chips">
+            <li class="chip clay-sm"></li>
+            <li class="chip clay-sm"></li>
+          </ul>
+        </div>
+        <div class="card clay">
+          <h3>Back-end</h3>
+          <ul class="chips">
+            <li class="chip clay-sm"></li>
+            <li class="chip clay-sm"></li>
+          </ul>
+        </div>
+        <div class="card clay">
+          <h3>Diplome</h3>
+          <ul class="chips">
+            <li class="chip clay-sm"></li>
+            <li class="chip clay-sm"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container section section--last">
+      <div class="panel clay contact">
+        <h2>Travaillons ensemble.</h2>
+
+        <a class="btn btn--accent clay-sm" href="mailto:aninaandri29@gmail.com">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          aninaandri29@gmail.com
+        </a>
+
+        <div class="links">
+          <a class="link-pill clay-sm" href="https://github.com/andrianina-razafimanantsoa">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+            GitHub
+          </a>
+          <a class="link-pill clay-sm" href="https://www.linkedin.com/in/andrianina-r-890619452/">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            LinkedIn
+          </a>
+          <a class="link-pill clay-sm" href="https://www.facebook.com/profile.php?id=100082452651563">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© 2026 Razafimanantsoa Andrianina · EMIT Fianarantsoa</footer>
+
+  <script src="matrix.js"></script>
+</body>
+
+</html>
